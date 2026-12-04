@@ -2,6 +2,8 @@
 
 Seeded enterprise events, reproducible action streams, simulation clocks, ledgers and replay digests. Generate identical synthetic worlds for controlled experiments with alternative policies.
 
+**Using an AI agent?** Start with [AGENTS.md](AGENTS.md) for the verification commands, source entry points and limits.
+
 ## Quick start
 
 ```sh
@@ -16,4 +18,4 @@ python examples/demo.py
 
 Python 3.11+. No runtime dependencies. The 25 scenarios are illustrative assumptions, not measured market frequencies. The public extract does not include the proprietary decision engine, policy comparisons or research results. Simulation outcomes are conditional on the assumptions and do not prove real-world economic benefits.
 
-AI agents: read AGENTS.md. MIT.
+ MIT.
