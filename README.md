@@ -18,4 +18,7 @@ python examples/demo.py
 
 Python 3.11+. No runtime dependencies. The 25 scenarios are illustrative assumptions, not measured market frequencies. The public extract does not include the proprietary decision engine, policy comparisons or research results. Simulation outcomes are conditional on the assumptions and do not prove real-world economic benefits.
 
- MIT.
+ [RSAL 1.0](LICENSE), source-available.
+
+## Licensing (prospective)
+[RSAL 1.0](LICENSE): up to two commercial human users free; from the third a commercial license is required. AI agents do not count. Prior MIT grants remain valid. [Paid subscriptions](https://github.com/rrglab/rrglab/blob/main/COMMERCIAL-SUBSCRIPTION-POLICY.txt).
